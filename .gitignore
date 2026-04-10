@@ -1,0 +1,33 @@
+# --- Angular & Compilación ---
+# Ignora la caché de Angular y los archivos generados por TypeScript
+.angular/
+/dist
+/tmp
+/out-tsc
+/bazel-out
+/coverage
+
+# --- Dependencias (Crucial para tu Thinkpad) ---
+# Ignora node_modules en cualquier subcarpeta
+node_modules/
+**/node_modules/
+npm-debug.log*
+yarn-error.log*
+.npm/
+
+# --- IDEs y Editores ---
+.vscode/
+.idea/
+.project
+.classpath
+.settings/
+*.sublime-workspace
+.history/
+
+# --- Archivos del Sistema ---
+.DS_Store
+Thumbs.db
+
+# --- Variables de Entorno ---
+.env
+.env.local
